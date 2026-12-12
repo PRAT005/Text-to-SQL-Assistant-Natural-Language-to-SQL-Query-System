@@ -1,0 +1,6 @@
+
+==================================================
+Timestamp: 2026-12-12 22:51:05
+User Question: Find employees earning above 50000
+Generated SQL: SELECT * FROM employees WHERE salary > ? 
+Execution Status: SUCCESS
